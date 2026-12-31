@@ -13,3 +13,5 @@ Sonar is a zero-trust GNOME Shell extension under `studio2201`.
 - **Process boundary:** `prefs.js` and its imports must never import compositor typelibs (`Meta`, `Clutter`, `St`, `Shell`).
 
 See `README.md` and `tests/test_refusal.js` for module inventory and invariants.
+
+- Git: Commit & push to https://git.donkey-augmented.ts.net/ (SSH :2222); weekly Tue 06:00 HST sync mirrors to GitHub.
